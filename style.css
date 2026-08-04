@@ -1,0 +1,52 @@
+<style>
+    body {
+        background-color: #fffafc;
+        color: #4a3e3e;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .navbar-custom {
+        background-color: #d63384 !important;
+    }
+
+    .btn-menu {
+        color: #ffffff !important;
+        border: 1px solid rgba(255, 255, 255, 0.6) !important;
+        border-radius: 20px !important;
+    }
+
+    .btn-menu:hover {
+        background-color: #ffffff !important;
+        color: #d63384 !important;
+    }
+
+    .header-rosa {
+        background: linear-gradient(135deg, #e83e8c, #f78da7) !important;
+        color: #ffffff;
+    }
+
+    .btn-rosa {
+        background-color: #d63384 !important;
+        color: #ffffff !important;
+        border-radius: 20px !important;
+        border: none !important;
+        padding: 8px 20px !important;
+    }
+
+    .btn-rosa:hover {
+        background-color: #b8256f !important;
+    }
+
+    h1, h2, h3 {
+        color: #b8256f;
+    }
+
+    .table-rosa thead {
+        background-color: #e83e8c !important;
+        color: #ffffff !important;
+    }
+
+    footer {
+        background-color: #4a2335 !important;
+    }
+</style>

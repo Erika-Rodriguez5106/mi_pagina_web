@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Familia - Erika Rodríguez</title>
+
+    <!-- Bootstrap 5.3.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Estilos en color Rosa -->
+    <style>
+        body {
+            background-color: #fffafc;
+            color: #4a3e3e;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .navbar-custom {
+            background-color: #d63384 !important;
+        }
+
+        .btn-menu {
+            color: #ffffff !important;
+            border: 1px solid rgba(255, 255, 255, 0.6) !important;
+            border-radius: 20px !important;
+        }
+
+        .btn-menu:hover {
+            background-color: #ffffff !important;
+            color: #d63384 !important;
+        }
+
+        .btn-rosa {
+            background-color: #d63384 !important;
+            color: #ffffff !important;
+            border-radius: 20px !important;
+            border: none !important;
+            padding: 8px 20px !important;
+        }
+
+        .btn-rosa:hover {
+            background-color: #b8256f !important;
+        }
+
+        h1, h2, h3 {
+            color: #b8256f;
+        }
+
+        footer {
+            background-color: #4a2335 !important;
+        }
+
+        /* Ajuste de tamaño uniforme para las fotos */
+        .foto-familia {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .foto-banner {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            object-position: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- MENÚ SUPERIOR -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom shadow-sm">
+        <div class="container-fluid d-flex justify-content-start gap-2">
+            <a class="navbar-brand me-auto fw-bold text-white" href="index.html">Erika Rodríguez ♥</a>
+            <a class="btn btn-menu btn-sm" href="index.html">Inicio</a>
+            <a class="btn btn-menu btn-sm" href="sobre-mi.html">Sobre Mí</a>
+            <a class="btn btn-menu btn-sm" href="familia.html">Mi Familia</a>
+            <a class="btn btn-menu btn-sm" href="estudios.html">Estudios</a>
+            <a class="btn btn-menu btn-sm" href="paseos.html">Paseos</a>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+    
+        <div class="text-center mb-4">
+            <h1>Mi Familia ♥</h1>
+            <p class="lead">Mi familia es mi motor diario y mi mayor bendición.</p>
+        </div>
+
+        <div class="mb-5">
+            <!-- Cambia 'imagenes/familia-juntos.jpg' por tu foto principal -->
+            <img src="C:\Users\User\OneDrive\Documents\Mi_pagina\imagenes\familia.jpeg" class="img-fluid rounded-4 shadow foto-banner" alt="Mi Familia Junta">
+        </div>
+
+        <hr>
+
+        <div class="row g-4 my-3">
+            
+            <!-- TARJETA: MATRIMONIO -->
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
+                    <!-- Foto con tu esposo -->
+                    <img src="C:\Users\User\OneDrive\Documents\Mi_pagina\imagenes\esposo.jpeg" class="card-img-top foto-familia" alt="Mi Matrimonio">
+                    <div class="card-body p-4 bg-white">
+                        <h3>Mi Matrimonio</h3>
+                        <p>Llevo <strong>8 años de casada</strong> con mi esposo. Durante este tiempo hemos construido un hogar basado en el respeto, el amor y el apoyo mutuo en cada proyecto personal y profesional.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
+                    <!-- Foto de tu hijo -->
+                    <img src="C:\Users\User\OneDrive\Documents\Mi_pagina\imagenes\liam.jpeg" class="card-img-top foto-familia" alt="Mi Hijo">
+                    <div class="card-body p-4 bg-white">
+                        <h3>Mi Hijo</h3>
+                        <p>Soy mamá de un hermoso niño que tiene 3 años y llena mis días de alegría y me motiva a seguir superándome como estudiante y profesional.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="my-4">
+            <h3>Actividades que Disfrutamos Juntos</h3>
+            <ol class="mt-3 fs-5">
+                <li class="mb-2">Paseos al aire libre los fines de semana.</li>
+                <li class="mb-2">Ver películas en familia.</li>
+                <li class="mb-2">Cocinar juntos recetas especiales.</li>
+                <li class="mb-2">Viajar y conocer nuevos lugares.</li>
+            </ol>
+        </div>
+
+        <a class="btn btn-rosa mt-3" href="estudios.html">Ver mis estudios y trabajo »</a>
+    </div>
+
+    <footer class="text-white text-center py-3 mt-5">
+        <p class="mb-0">© 2026 Erika Rodríguez - Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
